@@ -1,1 +1,1 @@
-![GeruDoku](https://i.vgy.me/PUcJsx.png)
+![GeruDoku](https://i.vgy.me/9GZFdq.png)
