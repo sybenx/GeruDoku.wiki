@@ -1,4 +1,4 @@
-![GeruDoku](https://i.vgy.me/9GZFdq.png)
+![GeruDoku](https://i.vgy.me/1ldVOO.png)
 
 Download the pack here:
 
